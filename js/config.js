@@ -3,5 +3,5 @@
 window.CREX_CONFIG = {
   SUPABASE_URL: 'https://bfgdapvkeavgvnqqzyeo.supabase.co',
   SUPABASE_ANON_KEY: 'sb_publishable_ZCIfd_0OOLkQeoFk1yQZkw_dK_UgOPo',
-  API_BASE: 'https://YOUR-CREX-API.onrender.com',
+  API_BASE: 'https://crex-api.onrender.com',
 };
