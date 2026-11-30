@@ -1,0 +1,9 @@
+{
+  "name": "crex-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "server": "node --env-file=.env server/index.js"
+  }
+}
